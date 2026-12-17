@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "hydradb",
+  "displayName": "HydraDB",
+  "version": "1.0.0",
+  "description": "HydraDB agentic memory: store, recall and search memories and knowledge with graph context.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Search my HydraDB memories for recent product decisions",
+    "Save this conversation to HydraDB",
+    "List my HydraDB databases and collections"
+  ],
+  "author": {
+    "name": "HydraDB",
+    "url": "https://hydradb.com"
+  },
+  "homepage": "https://docs.hydradb.com/plugins/mcp",
+  "repository": "https://github.com/kapilan-spec/hydradb-antigravity-plugin",
+  "license": "Apache-2.0"
+}
