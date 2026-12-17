@@ -3,7 +3,7 @@
   "name": "hydradb",
   "displayName": "HydraDB",
   "version": "1.0.0",
-  "description": "HydraDB agentic memory: store, recall and search memories and knowledge with graph context.",
+  "description": "Store, recall, and search HydraDB memories and knowledge from Antigravity, with graph context across your databases and collections.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Search my HydraDB memories for recent product decisions",
@@ -12,9 +12,19 @@
   ],
   "author": {
     "name": "HydraDB",
+    "email": "support@hydradb.com",
     "url": "https://hydradb.com"
   },
   "homepage": "https://docs.hydradb.com/plugins/mcp",
   "repository": "https://github.com/kapilan-spec/hydradb-antigravity-plugin",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "keywords": [
+    "hydradb",
+    "memory",
+    "mcp",
+    "database",
+    "knowledge-base",
+    "retrieval",
+    "context"
+  ]
 }
